@@ -4,7 +4,7 @@ All notable changes, in the order they were developed. (The git history groups t
 authoritative record of what changed in each release.)
 
 ## 1.3.0 – containers & deployment
-- **Docker:** Dockerfiles for every service (+ nginx frontend that proxies `/api`), `docker-compose.yml`, `.env.example`, `scripts/build-images.sh`.
+- **Docker:** a single root `Dockerfile` selected with `SERVICE=<name>` (for UIs that only accept "Dockerfile"); Dockerfiles for every service (+ nginx frontend that proxies `/api`), `docker-compose.yml`, `.env.example`, `scripts/build-images.sh`.
 - **Config:** new `container` Spring profile (Eureka off, DNS service names, health probes); services honour `$PORT`.
 - **Render:** `render.yaml` Blueprint (8 private services + public frontend, shared JWT secret, wired addresses).
 - **Kubernetes:** kustomize manifests (`k8s/base`, registry overlay, optional Ingress/HPA), probes, resource limits, non-root security context.

@@ -7,7 +7,7 @@
 ## What was added
 | Path | Purpose |
 |---|---|
-| `*/Dockerfile` (8 services), `frontend/Dockerfile` | Multi-stage images: Maven build → slim JRE 21 (non-root, small-heap JVM flags); React build → nginx |
+| `Dockerfile` (root, pick with `SERVICE=`), `*/Dockerfile` (8 services), `frontend/Dockerfile` | Multi-stage images: Maven build → slim JRE 21 (non-root, small-heap JVM flags); React build → nginx |
 | `frontend/nginx.conf.template` | Serves the SPA and proxies `/api/**` to the gateway (same-origin, no CORS) |
 | `docker-compose.yml`, `.env.example` | One-command local/single-host deployment with health-check ordering |
 | `render.yaml` | Render Blueprint: 8 private services + 1 public frontend, secrets/addresses wired automatically |
@@ -47,6 +47,22 @@ This stack = 8 private services ≈ **$56 / month**, plus the frontend on the **
 How the wiring works: `cinebook-api-gateway` generates `JWT_SECRET` once; every other service copies it (`fromService … envVarKey`). Each service gets the private-network address of the services it calls
 (`MOVIE_SERVICE_ADDR` …) from `fromService … hostport`. The public frontend proxies `/api/**` to the private gateway. All services are in the **Singapore** region (private networking requires one region) – change `region:` if you prefer another.
 Change a variable later in *Dashboard → service → Environment*. Redeploying a service resets its in-memory data.
+
+### 2b. Render without the Blueprint (manual "New Web/Private Service" form)
+Use the single root `Dockerfile` and pick the service with an environment variable:
+
+| Field | Value (same for every service) |
+|---|---|
+| Language | Docker |
+| Root Directory | *(leave empty)* |
+| Dockerfile Path | `Dockerfile` |
+| Docker Build Context Directory | *(leave empty)* |
+| Environment variable `SERVICE` | `auth-service`, `movie-service`, `theater-service`, `show-service`, `booking-service`, `notification-service`, `chatbot-service`, `api-gateway`, or `frontend` |
+
+Service types: the 8 backends are **Private Services** (Starter); `frontend` is a **Web Service** (Free is fine). Same **region** for all.
+Then add the runtime variables from the table below (all backends: `SPRING_PROFILES_ACTIVE=container`, the same `JWT_SECRET`, `APP_TIMEZONE=Asia/Kolkata`;
+callers also need `<SERVICE>_ADDR` = the target's internal `host:port` shown in the Render dashboard; frontend needs `API_HOSTPORT` = the gateway's internal `host:port`).
+Create order: notification, movie, theater, auth → show, booking → chatbot → gateway → frontend.
 
 ## 3. Kubernetes
 ### 3a. Local cluster with kind (or minikube)

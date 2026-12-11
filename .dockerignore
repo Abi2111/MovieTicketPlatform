@@ -9,6 +9,5 @@ data
 .idea
 .vscode
 k8s
-frontend
 docs
 scripts
