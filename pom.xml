@@ -32,6 +32,7 @@
     <module>show-service</module>
     <module>booking-service</module>
     <module>notification-service</module>
+    <module>chatbot-service</module>
   </modules>
 
   <dependencyManagement>
