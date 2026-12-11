@@ -1,0 +1,226 @@
+# Render Blueprint: Dashboard -> New -> Blueprint -> pick this repository.
+# Render has no Kubernetes; it runs these Docker containers. 8 private services (paid "starter" each) + 1 public frontend.
+services:
+  - type: web                         # the only public service: nginx serves the React app and proxies /api/** to the gateway
+    name: cinebook-frontend
+    runtime: docker
+    region: singapore
+    plan: free                        # free web services sleep after 15 min idle (about 1 min to wake); use "starter" to keep it always on
+    dockerfilePath: ./frontend/Dockerfile
+    dockerContext: ./frontend
+    healthCheckPath: /healthz
+    envVars:
+      - key: API_HOSTPORT
+        fromService:
+          type: pserv
+          name: cinebook-api-gateway
+          property: hostport
+  - type: pserv                       # private service: reachable only inside Render's private network
+    name: cinebook-auth-service
+    runtime: docker
+    region: singapore
+    plan: starter                     # 512 MB / 0.5 CPU. If a service restarts with out-of-memory, move it to "standard".
+    dockerfilePath: ./auth-service/Dockerfile
+    dockerContext: .
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: container
+      - key: APP_TIMEZONE
+        value: Asia/Kolkata
+      - key: JWT_SECRET
+        fromService:
+          type: pserv
+          name: cinebook-api-gateway
+          envVarKey: JWT_SECRET
+  - type: pserv                       # private service: reachable only inside Render's private network
+    name: cinebook-movie-service
+    runtime: docker
+    region: singapore
+    plan: starter                     # 512 MB / 0.5 CPU. If a service restarts with out-of-memory, move it to "standard".
+    dockerfilePath: ./movie-service/Dockerfile
+    dockerContext: .
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: container
+      - key: APP_TIMEZONE
+        value: Asia/Kolkata
+      - key: JWT_SECRET
+        fromService:
+          type: pserv
+          name: cinebook-api-gateway
+          envVarKey: JWT_SECRET
+  - type: pserv                       # private service: reachable only inside Render's private network
+    name: cinebook-theater-service
+    runtime: docker
+    region: singapore
+    plan: starter                     # 512 MB / 0.5 CPU. If a service restarts with out-of-memory, move it to "standard".
+    dockerfilePath: ./theater-service/Dockerfile
+    dockerContext: .
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: container
+      - key: APP_TIMEZONE
+        value: Asia/Kolkata
+      - key: JWT_SECRET
+        fromService:
+          type: pserv
+          name: cinebook-api-gateway
+          envVarKey: JWT_SECRET
+  - type: pserv                       # private service: reachable only inside Render's private network
+    name: cinebook-show-service
+    runtime: docker
+    region: singapore
+    plan: starter                     # 512 MB / 0.5 CPU. If a service restarts with out-of-memory, move it to "standard".
+    dockerfilePath: ./show-service/Dockerfile
+    dockerContext: .
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: container
+      - key: APP_TIMEZONE
+        value: Asia/Kolkata
+      - key: JWT_SECRET
+        fromService:
+          type: pserv
+          name: cinebook-api-gateway
+          envVarKey: JWT_SECRET
+      - key: MOVIE_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-movie-service
+          property: hostport
+      - key: THEATER_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-theater-service
+          property: hostport
+  - type: pserv                       # private service: reachable only inside Render's private network
+    name: cinebook-booking-service
+    runtime: docker
+    region: singapore
+    plan: starter                     # 512 MB / 0.5 CPU. If a service restarts with out-of-memory, move it to "standard".
+    dockerfilePath: ./booking-service/Dockerfile
+    dockerContext: .
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: container
+      - key: APP_TIMEZONE
+        value: Asia/Kolkata
+      - key: JWT_SECRET
+        fromService:
+          type: pserv
+          name: cinebook-api-gateway
+          envVarKey: JWT_SECRET
+      - key: SHOW_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-show-service
+          property: hostport
+      - key: NOTIFICATION_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-notification-service
+          property: hostport
+  - type: pserv                       # private service: reachable only inside Render's private network
+    name: cinebook-notification-service
+    runtime: docker
+    region: singapore
+    plan: starter                     # 512 MB / 0.5 CPU. If a service restarts with out-of-memory, move it to "standard".
+    dockerfilePath: ./notification-service/Dockerfile
+    dockerContext: .
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: container
+      - key: APP_TIMEZONE
+        value: Asia/Kolkata
+      - key: JWT_SECRET
+        fromService:
+          type: pserv
+          name: cinebook-api-gateway
+          envVarKey: JWT_SECRET
+  - type: pserv                       # private service: reachable only inside Render's private network
+    name: cinebook-chatbot-service
+    runtime: docker
+    region: singapore
+    plan: starter                     # 512 MB / 0.5 CPU. If a service restarts with out-of-memory, move it to "standard".
+    dockerfilePath: ./chatbot-service/Dockerfile
+    dockerContext: .
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: container
+      - key: APP_TIMEZONE
+        value: Asia/Kolkata
+      - key: JWT_SECRET
+        fromService:
+          type: pserv
+          name: cinebook-api-gateway
+          envVarKey: JWT_SECRET
+      - key: MOVIE_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-movie-service
+          property: hostport
+      - key: SHOW_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-show-service
+          property: hostport
+      - key: BOOKING_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-booking-service
+          property: hostport
+      - key: LLM_API_KEY
+        sync: false                     # Render asks for the value on first deploy (free Groq key, optional)
+      - key: LLM_MODEL
+        value: openai/gpt-oss-120b
+      - key: LLM_BASE_URL
+        value: https://api.groq.com/openai/v1
+  - type: pserv                       # private service: reachable only inside Render's private network
+    name: cinebook-api-gateway
+    runtime: docker
+    region: singapore
+    plan: starter                     # 512 MB / 0.5 CPU. If a service restarts with out-of-memory, move it to "standard".
+    dockerfilePath: ./api-gateway/Dockerfile
+    dockerContext: .
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: container
+      - key: APP_TIMEZONE
+        value: Asia/Kolkata
+      - key: JWT_SECRET
+        generateValue: true             # created once by Render; every other service copies it from here
+      - key: AUTH_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-auth-service
+          property: hostport
+      - key: MOVIE_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-movie-service
+          property: hostport
+      - key: THEATER_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-theater-service
+          property: hostport
+      - key: SHOW_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-show-service
+          property: hostport
+      - key: BOOKING_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-booking-service
+          property: hostport
+      - key: CHATBOT_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-chatbot-service
+          property: hostport
+      - key: NOTIFICATION_SERVICE_ADDR
+        fromService:
+          type: pserv
+          name: cinebook-notification-service
+          property: hostport
