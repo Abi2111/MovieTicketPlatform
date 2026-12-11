@@ -25,6 +25,7 @@
 
   <modules>
     <module>common-lib</module>
+    <module>discovery-server</module>
   </modules>
 
   <dependencyManagement>
