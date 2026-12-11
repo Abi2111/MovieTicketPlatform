@@ -28,6 +28,7 @@
     <module>discovery-server</module>
     <module>auth-service</module>
     <module>movie-service</module>
+    <module>theater-service</module>
   </modules>
 
   <dependencyManagement>

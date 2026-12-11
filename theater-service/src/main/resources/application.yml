@@ -1,0 +1,43 @@
+server:
+  port: 9003
+  error:
+    include-message: always
+spring:
+  application:
+    name: theater-service
+  datasource:
+    url: jdbc:h2:mem:theaterdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true            # http://localhost:9003/h2-console  -> JDBC URL jdbc:h2:mem:theaterdb, user sa, empty password
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true             # SQL logging
+    open-in-view: false
+  jackson:
+    default-property-inclusion: non_null
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8765/eureka
+  instance:
+    prefer-ip-address: true
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,info
+  endpoint:
+    health:
+      show-details: always
+app:
+  jwt:
+    secret: ${JWT_SECRET:movie-booking-platform-secret-key-change-me-0123456789abcdef}
+    access-expiration-ms: 3600000
+    refresh-expiration-ms: 604800000
+logging:
+  level:
+    com.moviebooking: DEBUG
