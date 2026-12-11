@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101828"/><stop offset=".55" stop-color="#27364f"/><stop offset="1" stop-color="#101828"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bg)"/>
+<circle cx="200.0" cy="216.0" r="36.0" fill="none" stroke="#7d93b8" stroke-width="4" opacity="0.9"/>
+<circle cx="200.0" cy="216.0" r="63.0" fill="none" stroke="#7d93b8" stroke-width="2" opacity="0.8"/>
+<circle cx="200.0" cy="216.0" r="90.0" fill="none" stroke="#7d93b8" stroke-width="4" opacity="0.7"/>
+<circle cx="200.0" cy="216.0" r="117.0" fill="none" stroke="#7d93b8" stroke-width="2" opacity="0.6"/>
+<circle cx="200.0" cy="216.0" r="144.0" fill="none" stroke="#7d93b8" stroke-width="4" opacity="0.5"/>
+<circle cx="200.0" cy="216.0" r="170.99999999999997" fill="none" stroke="#7d93b8" stroke-width="2" opacity="0.4"/>
+<circle cx="200.0" cy="216.0" r="198.0" fill="none" stroke="#7d93b8" stroke-width="4" opacity="0.29999999999999993"/>
+<circle cx="200.0" cy="216.0" r="30.0" fill="#7d93b8"/>
+<rect x="0.0" y="490.88302876841715" width="25.571428571428573" height="109.11697123158284" fill="#101828"/>
+<rect x="28.571428571428573" y="502.72282505585446" width="25.571428571428573" height="97.27717494414556" fill="#101828"/>
+<rect x="57.142857142857146" y="533.7127975480919" width="25.571428571428573" height="66.2872024519081" fill="#101828"/>
+<rect x="85.71428571428572" y="437.61383580180296" width="25.571428571428573" height="162.38616419819704" fill="#101828"/>
+<rect x="114.28571428571429" y="551.1505728612917" width="25.571428571428573" height="48.84942713870828" fill="#101828"/>
+<rect x="142.85714285714286" y="485.6327654331085" width="25.571428571428573" height="114.36723456689151" fill="#101828"/>
+<rect x="171.42857142857144" y="433.4246679557842" width="25.571428571428573" height="166.57533204421583" fill="#101828"/>
+<rect x="200.0" y="541.3324665718438" width="25.571428571428573" height="58.66753342815613" fill="#101828"/>
+<rect x="228.57142857142858" y="478.8362982004662" width="25.571428571428573" height="121.16370179953375" fill="#101828"/>
+<rect x="257.14285714285717" y="470.60219436576233" width="25.571428571428573" height="129.39780563423764" fill="#101828"/>
+<rect x="285.7142857142857" y="546.6017589560049" width="25.571428571428573" height="53.39824104399512" fill="#101828"/>
+<rect x="314.2857142857143" y="501.9694122198025" width="25.571428571428573" height="98.03058778019751" fill="#101828"/>
+<rect x="342.8571428571429" y="459.1405882172254" width="25.571428571428573" height="140.8594117827746" fill="#101828"/>
+<rect x="371.42857142857144" y="492.3332385005966" width="25.571428571428573" height="107.6667614994034" fill="#101828"/>
+<rect width="400" height="600" fill="url(#fade)"/>
+<text x="200.0" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" letter-spacing="6" fill="#7d93b8">TELUGU CINEMA</text>
+<text x="200.0" y="360.0" text-anchor="middle" font-family="'Arial Black',Impact,sans-serif" font-size="58" font-weight="900" fill="#fff" stroke="#101828" stroke-width="3" paint-order="stroke" letter-spacing="2">COMING</text>
+<text x="200.0" y="420.9" text-anchor="middle" font-family="'Arial Black',Impact,sans-serif" font-size="58" font-weight="900" fill="#fff" stroke="#101828" stroke-width="3" paint-order="stroke" letter-spacing="2">SOON</text>
+<text x="200.0" y="495.8" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#7d93b8" font-style="italic">Poster not available</text>
+<text x="200.0" y="582" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" letter-spacing="5" fill="#ffffffcc">NOW SHOWING  •  BOOK TICKETS</text>
+</svg>

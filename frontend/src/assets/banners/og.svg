@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050505"/><stop offset=".55" stop-color="#5b4300"/><stop offset="1" stop-color="#050505"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></linearGradient></defs>
+<rect width="1600" height="600" fill="url(#bg)"/>
+<circle cx="1152.0" cy="216.0" r="90.0" fill="none" stroke="#f5c518" stroke-width="3"/>
+<rect x="0" y="397.5696996753999" width="127" height="202.43030032460015" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="130" y="273.0071914541561" width="99" height="326.9928085458439" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="232" y="452.1710692445003" width="98" height="147.8289307554997" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="333" y="341.20466295296666" width="130" height="258.79533704703334" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="466" y="282.81158901645557" width="75" height="317.18841098354443" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="544" y="404.4089881639002" width="92" height="195.59101183609982" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="639" y="434.4565010069854" width="114" height="165.54349899301462" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="756" y="309.05873644072415" width="125" height="290.94126355927585" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="884" y="460.6405577685988" width="112" height="139.35944223140118" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="999" y="477.82004359444215" width="131" height="122.17995640555785" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="1133" y="457.59127049684855" width="86" height="142.40872950315145" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="1222" y="364.57265395813414" width="129" height="235.42734604186586" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="1354" y="416.52377376622223" width="87" height="183.47622623377774" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="1444" y="290.8000076476163" width="76" height="309.1999923523837" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="1523" y="421.5025071695019" width="69" height="178.49749283049815" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect x="1595" y="376.33820666172403" width="71" height="223.66179333827597" fill="#0a0a0a" stroke="#f5c518" stroke-width="1" opacity=".95"/>
+<rect width="1600" height="600" fill="url(#fade)"/>
+<text x="90" y="60" text-anchor="start" font-family="Arial,sans-serif" font-size="18" letter-spacing="6" fill="#f5c518">TELUGU CINEMA</text>
+<text x="90" y="252.0" text-anchor="start" font-family="'Arial Black',Impact,sans-serif" font-size="86" font-weight="900" fill="#fff" stroke="#050505" stroke-width="3" paint-order="stroke" letter-spacing="2">OG</text>
+<text x="90" y="356.3" text-anchor="start" font-family="Arial,sans-serif" font-size="26" fill="#f5c518" font-style="italic">Origin of gangsters</text>
+<text x="90" y="570" text-anchor="start" font-family="Arial,sans-serif" font-size="16" letter-spacing="5" fill="#ffffffcc">NOW SHOWING  •  BOOK TICKETS</text>
+</svg>

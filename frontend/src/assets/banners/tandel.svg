@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0f2e"/><stop offset=".55" stop-color="#d9534f"/><stop offset="1" stop-color="#2a0f2e"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></linearGradient></defs>
+<rect width="1600" height="600" fill="url(#bg)"/>
+<circle cx="1152.0" cy="300.0" r="120.0" fill="#ffd27a" opacity=".95"/>
+<path d="M0,360.0 Q400.0,340.0 800.0,360.0 T1600,360.0 V600 H0Z" fill="#2a0f2e" opacity="0.45"/>
+<path d="M0,401.99999999999994 Q400.0,381.99999999999994 800.0,401.99999999999994 T1600,401.99999999999994 V600 H0Z" fill="#2a0f2e" opacity="0.5700000000000001"/>
+<path d="M0,444.0 Q400.0,424.0 800.0,444.0 T1600,444.0 V600 H0Z" fill="#2a0f2e" opacity="0.69"/>
+<path d="M0,486.00000000000006 Q400.0,466.00000000000006 800.0,486.00000000000006 T1600,486.00000000000006 V600 H0Z" fill="#2a0f2e" opacity="0.81"/>
+<path d="M0,528.0 Q400.0,508.0 800.0,528.0 T1600,528.0 V600 H0Z" fill="#2a0f2e" opacity="0.9299999999999999"/>
+<polygon points="1024.0,372.0 1280.0,372.0 1216.0,402.0 1088.0,402.0" fill="#120a14"/>
+<polygon points="1152.0,372.0 1152.0,300.0 1248.0,372.0" fill="#120a14"/>
+<rect width="1600" height="600" fill="url(#fade)"/>
+<text x="90" y="60" text-anchor="start" font-family="Arial,sans-serif" font-size="18" letter-spacing="6" fill="#ffd27a">TELUGU CINEMA</text>
+<text x="90" y="252.0" text-anchor="start" font-family="'Arial Black',Impact,sans-serif" font-size="86" font-weight="900" fill="#fff" stroke="#2a0f2e" stroke-width="3" paint-order="stroke" letter-spacing="2">TANDEL</text>
+<text x="90" y="356.3" text-anchor="start" font-family="Arial,sans-serif" font-size="26" fill="#ffd27a" font-style="italic">Love against the tide</text>
+<text x="90" y="570" text-anchor="start" font-family="Arial,sans-serif" font-size="16" letter-spacing="5" fill="#ffffffcc">NOW SHOWING  •  BOOK TICKETS</text>
+</svg>

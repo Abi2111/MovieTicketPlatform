@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0b2e"/><stop offset=".55" stop-color="#6c3bd1"/><stop offset="1" stop-color="#0b0b2e"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></linearGradient></defs>
+<rect width="1600" height="600" fill="url(#bg)"/>
+<circle cx="1152.0" cy="216.0" r="36.0" fill="none" stroke="#27e1d6" stroke-width="4" opacity="0.9"/>
+<circle cx="1152.0" cy="216.0" r="63.0" fill="none" stroke="#27e1d6" stroke-width="2" opacity="0.8"/>
+<circle cx="1152.0" cy="216.0" r="90.0" fill="none" stroke="#27e1d6" stroke-width="4" opacity="0.7"/>
+<circle cx="1152.0" cy="216.0" r="117.0" fill="none" stroke="#27e1d6" stroke-width="2" opacity="0.6"/>
+<circle cx="1152.0" cy="216.0" r="144.0" fill="none" stroke="#27e1d6" stroke-width="4" opacity="0.5"/>
+<circle cx="1152.0" cy="216.0" r="170.99999999999997" fill="none" stroke="#27e1d6" stroke-width="2" opacity="0.4"/>
+<circle cx="1152.0" cy="216.0" r="198.0" fill="none" stroke="#27e1d6" stroke-width="4" opacity="0.29999999999999993"/>
+<circle cx="1152.0" cy="216.0" r="30.0" fill="#27e1d6"/>
+<rect x="0.0" y="489.35667041311166" width="111.28571428571429" height="110.64332958688834" fill="#0b0b2e"/>
+<rect x="114.28571428571429" y="465.2136296492423" width="111.28571428571429" height="134.78637035075772" fill="#0b0b2e"/>
+<rect x="228.57142857142858" y="464.0338178115214" width="111.28571428571429" height="135.96618218847863" fill="#0b0b2e"/>
+<rect x="342.8571428571429" y="533.1767534138514" width="111.28571428571429" height="66.82324658614854" fill="#0b0b2e"/>
+<rect x="457.14285714285717" y="550.566421512111" width="111.28571428571429" height="49.43357848788897" fill="#0b0b2e"/>
+<rect x="571.4285714285714" y="502.5324070476359" width="111.28571428571429" height="97.46759295236411" fill="#0b0b2e"/>
+<rect x="685.7142857142858" y="515.8256455888602" width="111.28571428571429" height="84.17435441113975" fill="#0b0b2e"/>
+<rect x="800.0" y="445.03405710496895" width="111.28571428571429" height="154.96594289503108" fill="#0b0b2e"/>
+<rect x="914.2857142857143" y="460.84176979889367" width="111.28571428571429" height="139.15823020110636" fill="#0b0b2e"/>
+<rect x="1028.5714285714287" y="472.6076708879392" width="111.28571428571429" height="127.39232911206078" fill="#0b0b2e"/>
+<rect x="1142.857142857143" y="478.31891369655807" width="111.28571428571429" height="121.68108630344194" fill="#0b0b2e"/>
+<rect x="1257.142857142857" y="464.70561666489584" width="111.28571428571429" height="135.29438333510413" fill="#0b0b2e"/>
+<rect x="1371.4285714285716" y="532.8200310982664" width="111.28571428571429" height="67.1799689017336" fill="#0b0b2e"/>
+<rect x="1485.7142857142858" y="493.9127674659304" width="111.28571428571429" height="106.08723253406961" fill="#0b0b2e"/>
+<rect width="1600" height="600" fill="url(#fade)"/>
+<text x="90" y="60" text-anchor="start" font-family="Arial,sans-serif" font-size="18" letter-spacing="6" fill="#27e1d6">TELUGU CINEMA</text>
+<text x="90" y="252.0" text-anchor="start" font-family="'Arial Black',Impact,sans-serif" font-size="86" font-weight="900" fill="#fff" stroke="#0b0b2e" stroke-width="3" paint-order="stroke" letter-spacing="2">KALKI</text>
+<text x="90" y="342.3" text-anchor="start" font-family="'Arial Black',Impact,sans-serif" font-size="86" font-weight="900" fill="#fff" stroke="#0b0b2e" stroke-width="3" paint-order="stroke" letter-spacing="2">2898 AD</text>
+<text x="90" y="446.6" text-anchor="start" font-family="Arial,sans-serif" font-size="26" fill="#27e1d6" font-style="italic">The future awakens</text>
+<text x="90" y="570" text-anchor="start" font-family="Arial,sans-serif" font-size="16" letter-spacing="5" fill="#ffffffcc">NOW SHOWING  •  BOOK TICKETS</text>
+</svg>

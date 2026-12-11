@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04121f"/><stop offset=".55" stop-color="#0b5f8a"/><stop offset="1" stop-color="#04121f"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bg)"/>
+<circle cx="200.0" cy="216.0" r="72.0" fill="#5fd0e8" opacity=".85"/>
+<path d="M0,330.0 Q100.0,302.0 200.0,330.0 T400,330.0 V600 H0Z" fill="#04121f" opacity="0.55"/>
+<path d="M0,375.0 Q100.0,347.0 200.0,375.0 T400,375.0 V600 H0Z" fill="#0b5f8a" opacity="0.63"/>
+<path d="M0,420.00000000000006 Q100.0,392.00000000000006 200.0,420.00000000000006 T400,420.00000000000006 V600 H0Z" fill="#04121f" opacity="0.7100000000000001"/>
+<path d="M0,465.0 Q100.0,437.0 200.0,465.0 T400,465.0 V600 H0Z" fill="#0b5f8a" opacity="0.79"/>
+<path d="M0,510.00000000000006 Q100.0,482.00000000000006 200.0,510.00000000000006 T400,510.00000000000006 V600 H0Z" fill="#04121f" opacity="0.8700000000000001"/>
+<path d="M0,555.0 Q100.0,527.0 200.0,555.0 T400,555.0 V600 H0Z" fill="#0b5f8a" opacity="0.9500000000000001"/>
+<rect width="400" height="600" fill="url(#fade)"/>
+<text x="200.0" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" letter-spacing="6" fill="#5fd0e8">TELUGU CINEMA</text>
+<text x="200.0" y="360.0" text-anchor="middle" font-family="'Arial Black',Impact,sans-serif" font-size="58" font-weight="900" fill="#fff" stroke="#04121f" stroke-width="3" paint-order="stroke" letter-spacing="2">DEVARA</text>
+<text x="200.0" y="434.9" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#5fd0e8" font-style="italic">Ruler of the coast</text>
+<text x="200.0" y="582" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" letter-spacing="5" fill="#ffffffcc">NOW SHOWING  •  BOOK TICKETS</text>
+</svg>

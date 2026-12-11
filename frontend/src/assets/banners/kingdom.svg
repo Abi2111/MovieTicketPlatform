@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b0508"/><stop offset=".55" stop-color="#7d1128"/><stop offset="1" stop-color="#1b0508"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></linearGradient></defs>
+<rect width="1600" height="600" fill="url(#bg)"/>
+<circle cx="1152.0" cy="216.0" r="96.0" fill="#f0c36a" opacity=".85"/>
+<rect x="952.0" y="396.0" width="400.0" height="204.0" fill="#12050a"/>
+<rect x="952.0" y="306.0" width="88.0" height="294.0" fill="#12050a"/>
+<polygon points="948.0,306.0 996.0,252.0 1044.0,306.0" fill="#12050a"/>
+<rect x="1105.8461538461538" y="306.0" width="88.0" height="294.0" fill="#12050a"/>
+<polygon points="1101.8461538461538,306.0 1149.8461538461538,252.0 1197.8461538461538,306.0" fill="#12050a"/>
+<rect x="1259.6923076923076" y="306.0" width="88.0" height="294.0" fill="#12050a"/>
+<polygon points="1255.6923076923076,306.0 1303.6923076923076,252.0 1351.6923076923076,306.0" fill="#12050a"/>
+<rect width="1600" height="600" fill="url(#fade)"/>
+<text x="90" y="60" text-anchor="start" font-family="Arial,sans-serif" font-size="18" letter-spacing="6" fill="#f0c36a">TELUGU CINEMA</text>
+<text x="90" y="252.0" text-anchor="start" font-family="'Arial Black',Impact,sans-serif" font-size="86" font-weight="900" fill="#fff" stroke="#1b0508" stroke-width="3" paint-order="stroke" letter-spacing="2">KINGDOM</text>
+<text x="90" y="356.3" text-anchor="start" font-family="Arial,sans-serif" font-size="26" fill="#f0c36a" font-style="italic">One crown. One war.</text>
+<text x="90" y="570" text-anchor="start" font-family="Arial,sans-serif" font-size="16" letter-spacing="5" fill="#ffffffcc">NOW SHOWING  •  BOOK TICKETS</text>
+</svg>

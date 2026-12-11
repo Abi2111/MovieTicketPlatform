@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a0a0a"/><stop offset=".55" stop-color="#c0392b"/><stop offset="1" stop-color="#3a0a0a"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></linearGradient></defs>
+<rect width="1600" height="600" fill="url(#bg)"/>
+<circle cx="1152.0" cy="216.0" r="102.00000000000001" fill="#f5a623" opacity=".9"/>
+<polygon points="0,600 0,389.0 228.57142857142858,403.0 457.14285714285717,391.0 685.7142857142858,389.0 914.2857142857143,397.0 1142.857142857143,407.0 1371.4285714285716,356.0 1600.0000000000002,355.0 1600,600" fill="#3a0a0a" opacity="0.55"/>
+<polygon points="0,600 0,449.0 228.57142857142858,444.0 457.14285714285717,464.0 685.7142857142858,462.0 914.2857142857143,407.0 1142.857142857143,396.0 1371.4285714285716,441.0 1600.0000000000002,422.0 1600,600" fill="#3a0a0a" opacity="0.8"/>
+<polygon points="0,600 0,453.99999999999994 228.57142857142858,446.99999999999994 457.14285714285717,504.0 685.7142857142858,440.99999999999994 914.2857142857143,512.0 1142.857142857143,485.99999999999994 1371.4285714285716,492.99999999999994 1600.0000000000002,514.0 1600,600" fill="#3a0a0a" opacity="1"/>
+<rect width="1600" height="600" fill="url(#fade)"/>
+<text x="90" y="60" text-anchor="start" font-family="Arial,sans-serif" font-size="18" letter-spacing="6" fill="#f5a623">TELUGU CINEMA</text>
+<text x="90" y="252.0" text-anchor="start" font-family="'Arial Black',Impact,sans-serif" font-size="86" font-weight="900" fill="#fff" stroke="#3a0a0a" stroke-width="3" paint-order="stroke" letter-spacing="2">PUSHPA</text>
+<text x="90" y="342.3" text-anchor="start" font-family="'Arial Black',Impact,sans-serif" font-size="86" font-weight="900" fill="#fff" stroke="#3a0a0a" stroke-width="3" paint-order="stroke" letter-spacing="2">THE RULE</text>
+<text x="90" y="446.6" text-anchor="start" font-family="Arial,sans-serif" font-size="26" fill="#f5a623" font-style="italic">Fire never bows</text>
+<text x="90" y="570" text-anchor="start" font-family="Arial,sans-serif" font-size="16" letter-spacing="5" fill="#ffffffcc">NOW SHOWING  •  BOOK TICKETS</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0a0a"/><stop offset=".55" stop-color="#7a1f0f"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".78"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bg)"/>
+<line x1="120" y1="0" x2="-66.39583030626119" y2="372.7916606125224" stroke="#ff7a1a" stroke-width="15" opacity="0.5480291213053405"/>
+<line x1="79" y1="0" x2="-81.8120293019847" y2="321.6240586039694" stroke="#7a1f0f" stroke-width="4" opacity="0.5507955072425375"/>
+<line x1="148" y1="0" x2="-98.05428217949702" y2="492.10856435899404" stroke="#7a1f0f" stroke-width="16" opacity="0.3794235282463139"/>
+<line x1="266" y1="0" x2="51.59839901902237" y2="428.80320196195527" stroke="#ff7a1a" stroke-width="8" opacity="0.7398727751249988"/>
+<line x1="54" y1="0" x2="-127.40634943342246" y2="362.8126988668449" stroke="#7a1f0f" stroke-width="4" opacity="0.7644600243892097"/>
+<line x1="133" y1="0" x2="-113.05374062515597" y2="492.10748125031193" stroke="#7a1f0f" stroke-width="7" opacity="0.43240912970099576"/>
+<line x1="148" y1="0" x2="-77.23707228957562" y2="450.47414457915124" stroke="#ff7a1a" stroke-width="15" opacity="0.8304614814171506"/>
+<line x1="190" y1="0" x2="29.593809683809354" y2="320.8123806323813" stroke="#7a1f0f" stroke-width="13" opacity="0.518701237707218"/>
+<line x1="198" y1="0" x2="-12.714453085249858" y2="421.4289061704997" stroke="#7a1f0f" stroke-width="6" opacity="0.47366111007924333"/>
+<circle cx="200.0" cy="216.0" r="84.00000000000001" fill="none" stroke="#ff7a1a" stroke-width="6"/>
+<rect width="400" height="600" fill="url(#fade)"/>
+<text x="200.0" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" letter-spacing="6" fill="#ff7a1a">TELUGU CINEMA</text>
+<text x="200.0" y="360.0" text-anchor="middle" font-family="'Arial Black',Impact,sans-serif" font-size="58" font-weight="900" fill="#fff" stroke="#0a0a0a" stroke-width="3" paint-order="stroke" letter-spacing="2">SALAAR</text>
+<text x="200.0" y="434.9" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#ff7a1a" font-style="italic">Ceasefire is over</text>
+<text x="200.0" y="582" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" letter-spacing="5" fill="#ffffffcc">NOW SHOWING  •  BOOK TICKETS</text>
+</svg>
