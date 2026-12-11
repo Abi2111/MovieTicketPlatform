@@ -29,6 +29,7 @@
     <module>auth-service</module>
     <module>movie-service</module>
     <module>theater-service</module>
+    <module>show-service</module>
   </modules>
 
   <dependencyManagement>
