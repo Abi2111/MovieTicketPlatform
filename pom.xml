@@ -26,6 +26,7 @@
   <modules>
     <module>common-lib</module>
     <module>discovery-server</module>
+    <module>api-gateway</module>
     <module>auth-service</module>
     <module>movie-service</module>
     <module>theater-service</module>
