@@ -1,0 +1,30 @@
+# Active with SPRING_PROFILES_ACTIVE=container (Docker Compose, Kubernetes, Render).
+# No Eureka: the platform's DNS is the service registry. Each address can be overridden with <SERVICE_NAME>_ADDR=host:port.
+eureka:
+  client:
+    enabled: false
+spring:
+  cloud:
+    discovery:
+      client:
+        simple:
+          instances:
+            auth-service:
+              - uri: http://${AUTH_SERVICE_ADDR:auth-service:9001}
+            movie-service:
+              - uri: http://${MOVIE_SERVICE_ADDR:movie-service:9002}
+            theater-service:
+              - uri: http://${THEATER_SERVICE_ADDR:theater-service:9003}
+            show-service:
+              - uri: http://${SHOW_SERVICE_ADDR:show-service:9004}
+            booking-service:
+              - uri: http://${BOOKING_SERVICE_ADDR:booking-service:9005}
+            notification-service:
+              - uri: http://${NOTIFICATION_SERVICE_ADDR:notification-service:9006}
+            chatbot-service:
+              - uri: http://${CHATBOT_SERVICE_ADDR:chatbot-service:9007}
+management:
+  endpoint:
+    health:
+      probes:
+        enabled: true          # /actuator/health/liveness and /readiness for Kubernetes
