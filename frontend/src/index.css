@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { margin: 0; min-height: 100%; }
+body {
+  font-family: 'Inter', 'Segoe UI', Roboto, Arial, sans-serif;
+  color: #e6efff;
+  background: linear-gradient(180deg, #0c2342 0%, #14509a 45%, #2196f3 100%) fixed;
+}
+@layer components {
+  .shell { @apply mx-auto my-3 sm:my-6 max-w-[1440px] rounded-[28px] sm:rounded-[44px] bg-ink-900 border border-white/5 shadow-2xl overflow-hidden; }
+  .panel { @apply rounded-2xl bg-ink-800 border border-white/5; }
+  .pill { @apply inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-ink-800 px-4 py-2 text-sm text-slate-200 hover:border-brand/60 hover:text-white transition; }
+  .pill-active { @apply border-brand bg-ink-600 text-white; }
+  .btn-primary { @apply inline-flex items-center justify-center rounded-full bg-brand px-8 py-3 font-semibold text-white shadow-glow hover:bg-brand-glow transition disabled:opacity-40 disabled:shadow-none disabled:cursor-not-allowed; }
+  .section-title { @apply text-xl font-bold text-white mb-4; }
+}
+.scrollbar-thin::-webkit-scrollbar { height: 6px; width: 6px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #1f4278; border-radius: 6px; }
