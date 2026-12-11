@@ -27,6 +27,7 @@
     <module>common-lib</module>
     <module>discovery-server</module>
     <module>auth-service</module>
+    <module>movie-service</module>
   </modules>
 
   <dependencyManagement>
