@@ -1,0 +1,185 @@
+# Local / single-host deployment:   docker compose up --build        ->  http://localhost:3000
+# Needs ~4 GB RAM for Docker. Copy .env.example to .env to set JWT_SECRET / LLM_API_KEY.
+name: cinebook
+
+x-backend-env: &backend-env
+  SPRING_PROFILES_ACTIVE: container
+  JWT_SECRET: ${JWT_SECRET:-change-me-use-a-long-random-string-0123456789abcdef}
+  APP_TIMEZONE: ${APP_TIMEZONE:-Asia/Kolkata}
+
+services:
+  auth-service:
+    build:
+      context: .
+      dockerfile: auth-service/Dockerfile
+    image: cinebook/auth-service:1.3.0
+    restart: unless-stopped
+    environment:
+      <<: *backend-env
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:9001/actuator/health | grep -q UP || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 40s
+
+  movie-service:
+    build:
+      context: .
+      dockerfile: movie-service/Dockerfile
+    image: cinebook/movie-service:1.3.0
+    restart: unless-stopped
+    environment:
+      <<: *backend-env
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:9002/actuator/health | grep -q UP || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 40s
+
+  theater-service:
+    build:
+      context: .
+      dockerfile: theater-service/Dockerfile
+    image: cinebook/theater-service:1.3.0
+    restart: unless-stopped
+    environment:
+      <<: *backend-env
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:9003/actuator/health | grep -q UP || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 40s
+
+  show-service:
+    build:
+      context: .
+      dockerfile: show-service/Dockerfile
+    image: cinebook/show-service:1.3.0
+    restart: unless-stopped
+    environment:
+      <<: *backend-env
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:9004/actuator/health | grep -q UP || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 40s
+    depends_on:
+      movie-service:
+        condition: service_healthy
+      theater-service:
+        condition: service_healthy
+
+  booking-service:
+    build:
+      context: .
+      dockerfile: booking-service/Dockerfile
+    image: cinebook/booking-service:1.3.0
+    restart: unless-stopped
+    environment:
+      <<: *backend-env
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:9005/actuator/health | grep -q UP || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 40s
+    depends_on:
+      show-service:
+        condition: service_healthy
+      notification-service:
+        condition: service_healthy
+
+  notification-service:
+    build:
+      context: .
+      dockerfile: notification-service/Dockerfile
+    image: cinebook/notification-service:1.3.0
+    restart: unless-stopped
+    environment:
+      <<: *backend-env
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:9006/actuator/health | grep -q UP || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 40s
+
+  chatbot-service:
+    build:
+      context: .
+      dockerfile: chatbot-service/Dockerfile
+    image: cinebook/chatbot-service:1.3.0
+    restart: unless-stopped
+    environment:
+      <<: *backend-env
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-openai/gpt-oss-120b}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.groq.com/openai/v1}
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:9007/actuator/health | grep -q UP || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 40s
+    depends_on:
+      movie-service:
+        condition: service_healthy
+      show-service:
+        condition: service_healthy
+      booking-service:
+        condition: service_healthy
+
+  api-gateway:
+    build:
+      context: .
+      dockerfile: api-gateway/Dockerfile
+    image: cinebook/api-gateway:1.3.0
+    restart: unless-stopped
+    environment:
+      <<: *backend-env
+    ports:
+      - "9090:9090"      # optional: lets you curl the API directly
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:9090/actuator/health | grep -q UP || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 40s
+    depends_on:
+      auth-service:
+        condition: service_healthy
+      movie-service:
+        condition: service_healthy
+      theater-service:
+        condition: service_healthy
+      show-service:
+        condition: service_healthy
+      booking-service:
+        condition: service_healthy
+      chatbot-service:
+        condition: service_healthy
+      notification-service:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+    image: cinebook/frontend:1.3.0
+    restart: unless-stopped
+    environment:
+      PORT: "8080"
+      API_HOSTPORT: api-gateway:9090
+    ports:
+      - "3000:8080"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8080/healthz || exit 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    depends_on:
+      api-gateway:
+        condition: service_healthy
