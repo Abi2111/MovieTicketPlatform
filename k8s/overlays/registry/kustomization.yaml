@@ -1,0 +1,34 @@
+# Use images from a container registry (GHCR, Docker Hub, ECR, ACR, GAR ...).
+# 1) edit REGISTRY below  2) kubectl apply -k k8s/overlays/registry
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../../base
+images:
+  - name: cinebook/auth-service
+    newName: REGISTRY/cinebook-auth-service          # e.g. ghcr.io/your-github-user/cinebook-auth-service
+    newTag: "1.3.0"
+  - name: cinebook/movie-service
+    newName: REGISTRY/cinebook-movie-service          # e.g. ghcr.io/your-github-user/cinebook-movie-service
+    newTag: "1.3.0"
+  - name: cinebook/theater-service
+    newName: REGISTRY/cinebook-theater-service          # e.g. ghcr.io/your-github-user/cinebook-theater-service
+    newTag: "1.3.0"
+  - name: cinebook/show-service
+    newName: REGISTRY/cinebook-show-service          # e.g. ghcr.io/your-github-user/cinebook-show-service
+    newTag: "1.3.0"
+  - name: cinebook/booking-service
+    newName: REGISTRY/cinebook-booking-service          # e.g. ghcr.io/your-github-user/cinebook-booking-service
+    newTag: "1.3.0"
+  - name: cinebook/notification-service
+    newName: REGISTRY/cinebook-notification-service          # e.g. ghcr.io/your-github-user/cinebook-notification-service
+    newTag: "1.3.0"
+  - name: cinebook/chatbot-service
+    newName: REGISTRY/cinebook-chatbot-service          # e.g. ghcr.io/your-github-user/cinebook-chatbot-service
+    newTag: "1.3.0"
+  - name: cinebook/api-gateway
+    newName: REGISTRY/cinebook-api-gateway          # e.g. ghcr.io/your-github-user/cinebook-api-gateway
+    newTag: "1.3.0"
+  - name: cinebook/frontend
+    newName: REGISTRY/cinebook-frontend          # e.g. ghcr.io/your-github-user/cinebook-frontend
+    newTag: "1.3.0"

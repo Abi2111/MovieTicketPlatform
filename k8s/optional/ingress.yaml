@@ -1,0 +1,17 @@
+# Optional: expose the app with an Ingress (needs an ingress controller, e.g. ingress-nginx). Edit the host first.
+#   kubectl apply -f k8s/optional/ingress.yaml
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: cinebook
+  namespace: cinebook
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: cinebook.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service: {name: frontend, port: {number: 80}}
