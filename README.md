@@ -23,6 +23,9 @@ movie-booking-platform
 ## Prerequisites
 JDK **21**, Maven 3.9+, Node 18+ (for the frontend). About 2.5 GB free RAM (8 small JVMs). No Docker/Kafka/RabbitMQ needed.
 
+## Deploy with Docker / Kubernetes / Render
+See **[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)** – `docker compose up --build`, a Render Blueprint (`render.yaml`) and Kubernetes manifests (`k8s/`).
+
 ## Run – IntelliJ IDEA
 1. *File → Open* → select the root `pom.xml` → "Open as Project". Set Project SDK = 21. Enable *Settings → Build → Compiler → Annotation Processors → Enable* (Lombok / MapStruct).
 2. Run these `*Application` classes in this order (wait for each to start): `DiscoveryServerApplication` → `AuthServiceApplication`, `MovieServiceApplication`, `TheaterServiceApplication`, `NotificationServiceApplication` → `ShowServiceApplication`, `BookingServiceApplication`, `ChatbotServiceApplication` → `ApiGatewayApplication`.
